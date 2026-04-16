@@ -1,0 +1,5 @@
+pygame-ce>=2.5.3
+
+# Dependências opcionais (descomente quando necessário):
+# pytmx>=3.32        # Suporte a mapas .tmx do Tiled
+# pygame-gui>=0.6.9  # Widgets de UI

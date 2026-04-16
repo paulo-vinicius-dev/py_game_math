@@ -1,0 +1,52 @@
+# ── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Distribuição / empacotamento
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# ── IDEs ──────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Sistema operacional ───────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Pygame / jogo ─────────────────────────────────────────
+# Saves e dados de jogo gerados em runtime
+saves/
+*.sav
+*.dat
+
+# Screenshots capturadas pelo jogo
+screenshots/
+
+# Cache de assets compilados (ex: tilesets pré-processados)
+assets/cache/
+
+# ── Testes ────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── Misc ──────────────────────────────────────────────────
+*.log
+.env
